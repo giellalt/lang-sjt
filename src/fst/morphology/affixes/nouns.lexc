@@ -1,6 +1,6 @@
 !! Noun inflection
 !  ---------------
-!! Nouns in the Ter Sami language inflect for number, case, and possessor.
+!! Nouns in the Ter Sami language inflect for number and case.
 
 !! "class-1"    = monosyllabic/palatalized inflection foot
 !! "subclass-A" = str-wk, depalatalization in Ill.Sg ?no ablaut/umlaut?
@@ -90,6 +90,22 @@ LEXICON SgLocSuf
 
 LEXICON SgComSuf
 +Sg+Com:%>энҍ # ;
+
+
+!! 2Noun derivation
+!  ---------------
+!! Noun stems in the Ter Sami language can be derived. Bases from which nouns are derived can be other nouns, numerals, adjectives, verbs, and ??. Derived nouns can inflect for all cases and both numbers.
+
+!! Noun2Noun derivation
+!  --------------------
+
+!! "dim"
+
+LEXICON DimSuf
++Sg+Nom:%>ai # ;
++Sg+Gen:%>ai # ;
++Sg+Acc:%>ai # ;
++Pl+Nom:%>ai # ;
 
 ! vim: set ft=xfst-lexc: !!this line was included in the empty project file
 
